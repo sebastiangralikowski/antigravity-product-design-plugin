@@ -1,0 +1,13 @@
+{
+  "name": "product-design",
+  "displayName": "Product Design",
+  "version": "0.1.56",
+  "repository": "https://github.com/sebastiangralikowski/antigravity-product-design-plugin",
+  "description": "Turn early product ideas, live URLs, and static screenshots into interactive prototypes teams can review. Explore visual directions with image generation, audit user flows, research UX friction, clone live URLs, and build web or mobile prototypes.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Help me get started with Product Design",
+    "Turn this product idea into three visual directions",
+    "Audit this product flow for UX and accessibility issues"
+  ]
+}
